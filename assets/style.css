@@ -82,7 +82,8 @@ section{padding:110px 0;position:relative}
 .box p{margin:8px 0 0;color:var(--tx2)}
 /* zrzuty */
 .shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 22px 20px;margin:36px -22px 0;scrollbar-width:thin}
-.shots img{width:min(250px,60vw);flex:none;border-radius:22px;scroll-snap-align:center;box-shadow:0 20px 50px #0007}
+.shots img{width:min(250px,62vw);height:auto;aspect-ratio:9/16;object-fit:cover;flex:none;border-radius:22px;scroll-snap-align:center;box-shadow:0 20px 50px #0007}
+@media (min-width:900px){.shots{overflow:visible;margin:36px 0 0;padding:8px 0 20px}.shots img{width:calc((100% - 72px)/5)}}
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:50px}
 .feats .box h3{font-size:20px}
 .kit{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
