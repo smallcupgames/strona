@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Small Cup Games">
+  <style>.steam path{animation:s 3s ease-in-out infinite}.steam path+path{animation-delay:.6s}@keyframes s{0%,100%{opacity:.3;transform:translateY(1.5px)}50%{opacity:1;transform:translateY(-1.5px)}}@media (prefers-reduced-motion:reduce){.steam path{animation:none}}</style>
+  <g class="steam" fill="none" stroke="#ffc15a" stroke-width="2.6" stroke-linecap="round">
+    <path d="M26 6c-3 4 3 6 0 10"/>
+    <path d="M34 4c-3 4 3 6 0 10"/>
+  </g>
+  <path d="M12 24h34l-3.2 20.5A9 9 0 0 1 33.9 52H24.1a9 9 0 0 1-8.9-7.5z" fill="#fff4ea"/>
+  <path d="M45.5 28.5h3.2a6.3 6.3 0 0 1 0 12.6h-5.1" fill="none" stroke="#fff4ea" stroke-width="3.6"/>
+  <ellipse cx="29" cy="24" rx="17" ry="4.6" fill="#fff4ea"/>
+  <ellipse cx="29" cy="24.2" rx="14.2" ry="3.4" fill="#1c0a14"/>
+  <ellipse cx="29" cy="24.2" rx="9.6" ry="2.3" fill="none" stroke="#ff9a3c" stroke-width="1.6"/>
+  <ellipse cx="29" cy="24.2" rx="4.2" ry="1.4" fill="#0b0408"/>
+  <path d="M6 54.5h46" stroke="#fff4ea" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
