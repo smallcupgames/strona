@@ -60,6 +60,16 @@ T = {
  'alt4': {'en':'20 story levels: Gulpy versus Szarak','pl':'20 poziomów historii: Gulpy kontra Szarak','de':'20 Story-Level: Gulpy gegen Szarak','es':'20 niveles de historia: Gulpy contra Szarak','fr':'20 niveaux d’histoire : Gulpy contre Szarak','zh':'20 个故事关卡：Gulpy 对决 Szarak','th':'20 ด่านเนื้อเรื่อง: Gulpy ปะทะ Szarak','ja':'ストーリー20ステージ：Gulpy vs Szarak'},
  'alt5': {'en':'Start screen','pl':'Ekran startowy','de':'Startbildschirm','es':'Pantalla de inicio','fr':'Écran d’accueil','zh':'开始界面','th':'หน้าจอเริ่มต้น','ja':'スタート画面'},
 }
+
+def _g(a, b): return a + G + b + '</span>'
+T.update({
+ 'cap1': {'en':_g('Hold and pull. ','Let go before it crushes you.'),'pl':_g('Trzymaj i przyciągaj. ','Puść, zanim Cię zmiażdży.'),'de':_g('Halten und anziehen. ','Loslassen, bevor es dich zerquetscht.'),'es':_g('Mantén y atrae. ','Suelta antes de que te aplaste.'),'fr':_g('Maintenez et attirez. ','Relâchez avant d’être écrasé.'),'zh':_g('按住吸引。','被撞扁前松手！'),'th':_g('แตะค้างแล้วดูด ','ปล่อยก่อนโดนชนแบน!'),'ja':_g('押して引き寄せる。','つぶされる前に離せ！')},
+ 'cap2': {'en':_g('A near miss? ','Bonus points!'),'pl':_g('Mijanka o włos? ','Garść punktów!'),'de':_g('Knapp vorbei? ','Bonuspunkte!'),'es':_g('¿Por los pelos? ','¡Puntos extra!'),'fr':_g('De justesse ? ','Points bonus !'),'zh':_g('惊险擦过？','额外加分！'),'th':_g('เฉียดฉิว? ','ได้คะแนนโบนัส!'),'ja':_g('ギリギリ回避？','ボーナス！')},
+ 'cap3': {'en':_g('From asteroids to ','stars and galaxies'),'pl':_g('Od asteroid do ','gwiazd i galaktyk'),'de':_g('Von Asteroiden zu ','Sternen und Galaxien'),'es':_g('De asteroides a ','estrellas y galaxias'),'fr':_g('Des astéroïdes aux ','étoiles et galaxies'),'zh':_g('从小行星到','恒星与星系'),'th':_g('จากดาวเคราะห์น้อยสู่','ดวงดาวและกาแล็กซี'),'ja':_g('小惑星から','星と銀河へ')},
+ 'cap4': {'en':G+'20 story levels:</span> Gulpy vs Szarak','pl':G+'20 poziomów historii:</span> Gulpy kontra Szarak','de':G+'20 Story-Level:</span> Gulpy gegen Szarak','es':G+'20 niveles de historia:</span> Gulpy contra Szarak','fr':G+'20 niveaux d’histoire :</span> Gulpy contre Szarak','zh':G+'20 个故事关卡：</span>Gulpy 对决 Szarak','th':G+'20 ด่านเนื้อเรื่อง:</span> Gulpy ปะทะ Szarak','ja':G+'ストーリー20ステージ：</span>Gulpy vs Szarak'},
+ 'cap5': {'en':_g('Little black hole. ','Big appetite.'),'pl':_g('Mała czarna dziura. ','Wielki apetyt.'),'de':_g('Kleines Schwarzes Loch. ','Großer Hunger.'),'es':_g('Pequeño agujero negro. ','Gran apetito.'),'fr':_g('Petit trou noir. ','Gros appétit.'),'zh':_g('小小黑洞，','大大胃口。'),'th':_g('หลุมดำจิ๋ว ','แต่กินจุ!'),'ja':_g('ちいさなブラックホール。','でも大食い。')},
+})
+
 # Imię złoczyńcy: po polsku Szarak, w innych językach Greyzer (grey + freezer)
 VILLAIN = {'en':'Greyzer','pl':'Szarak','de':'Greyzer','es':'Greyzer','fr':'Greyzer','zh':'格雷泽','th':'เกรย์เซอร์','ja':'グレイザー'}
 T['villain'] = VILLAIN

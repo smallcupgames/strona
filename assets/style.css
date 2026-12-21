@@ -82,8 +82,10 @@ section{padding:110px 0;position:relative}
 .box p{margin:8px 0 0;color:var(--tx2)}
 /* zrzuty */
 .shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 22px 20px;margin:36px -22px 0;scrollbar-width:thin}
-.shots img{width:min(250px,62vw);height:auto;aspect-ratio:9/16;object-fit:cover;flex:none;border-radius:22px;scroll-snap-align:center;box-shadow:0 20px 50px #0007}
-@media (min-width:900px){.shots{overflow:visible;margin:36px 0 0;padding:8px 0 20px}.shots img{width:calc((100% - 72px)/5)}}
+.shot{flex:none;width:min(250px,62vw);margin:0;scroll-snap-align:center;display:flex;flex-direction:column;gap:14px}
+.shot figcaption{font-weight:850;font-size:17px;line-height:1.25;text-align:center;letter-spacing:-.01em;min-height:2.5em;text-wrap:balance}
+.shot img{width:100%;height:auto;aspect-ratio:540/970;object-fit:cover;border-radius:24px;border:6px solid #0d0509;box-shadow:0 0 0 1px #ffffff1a,0 20px 50px #0008}
+@media (min-width:900px){.shots{overflow:visible;margin:36px 0 0;padding:8px 0 20px}.shot{width:calc((100% - 72px)/5)}.shot figcaption{font-size:15px}}
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:50px}
 .feats .box h3{font-size:20px}
 .kit{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
