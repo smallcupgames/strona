@@ -19,3 +19,13 @@ Nowa karta w sekcji „Gry” w `index.html` (zamiast karty „Kolejna gra się 
 - Ścieżki do plików zawsze względne (`assets/...`, `../assets/...`), żeby strona działała pod każdym adresem. Wyjątek: `404.html`.
 - Bez zewnętrznych czcionek, skryptów i liczników, więc nie trzeba okienka zgody na ciasteczka.
 - Polityka prywatności Gulpy: `gulpy/prywatnosc.html`. Ten sam adres jest wpisany w Google Play.
+
+## Logo
+
+- `assets/logo.svg`: logo na stronie, z delikatnie unoszącą się parą.
+- `logo/logo.svg`: to samo logo bez animacji, do druku i innych zastosowań.
+- `logo/logo-512.png`, `logo-256.png`, `logo-128.png`, `logo-64.png`: przezroczyste tło, do ciemnych teł.
+- `logo/logo-tlo-512.png`: logo na ciemnym, zaokrąglonym kwadracie, do jasnych teł i jako awatar.
+- `logo/logo-z-nazwa-jasne-tlo.png` i `logo-z-nazwa-ciemne-tlo.png`: logo z napisem, np. do stopki maila.
+
+Kubek ze spodkiem i przyciskami jak na padzie: krzyżak i 4 kolorowe przyciski. Wybór Jana z 21.12.2026.
