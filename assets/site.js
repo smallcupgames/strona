@@ -22,6 +22,12 @@
       if (el.dataset.enAlt === undefined) el.dataset.enAlt = el.alt;
       el.alt = t[el.dataset.tAlt] || el.dataset.enAlt;
     });
+    // zrzuty ekranu w języku strony: img/<język>/zrzut-N.jpg, a gdy ich brak, zostaje zwykły img/zrzut-N.jpg
+    document.querySelectorAll('img[data-shot]').forEach(function (el) {
+      if (!el.dataset.base) el.dataset.base = el.getAttribute('src');
+      el.onerror = function () { el.onerror = null; el.src = el.dataset.base; };
+      el.src = 'img/' + lang + '/' + el.dataset.shot;
+    });
     var m = document.querySelector('meta[name="t-title"]');
     if (m) { if (!document.body.dataset.enTitle) document.body.dataset.enTitle = document.title; document.title = t[m.content] || document.body.dataset.enTitle; }
     var s = document.getElementById('lang'); if (s) s.value = lang;
