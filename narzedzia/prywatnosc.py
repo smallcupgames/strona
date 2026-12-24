@@ -216,6 +216,7 @@ page = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://smallcupgames.com/gulpy/prywatnosc.html">
 <link rel="icon" href="img/ikona.png" type="image/png">
 <title>Gulpy: Privacy policy</title>
 <style>
