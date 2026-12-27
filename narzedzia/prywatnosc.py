@@ -238,7 +238,7 @@ page = f'''<!DOCTYPE html>
 <body>
 <main>
 <div class="top">
-  <p class="data"><a href="../index.html">← Small Cup Games</a> · <a href="index.html">Gulpy</a></p>
+  <p class="data"><a href="../">← Small Cup Games</a> · <a href="./">Gulpy</a></p>
   <select id="lang" aria-label="Language">{opts}</select>
 </div>
 {chr(10).join(article(c) for c in order)}

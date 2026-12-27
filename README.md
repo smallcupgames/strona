@@ -17,6 +17,7 @@ Nowa karta w sekcji „Gry” w `index.html` (zamiast karty „Kolejna gra się 
 ## Zasady
 
 - Ścieżki do plików zawsze względne (`assets/...`, `../assets/...`), żeby strona działała pod każdym adresem. Wyjątek: `404.html`.
+- Linki do stron bez `index.html` (`./`, `../`, `gulpy/`), zgodnie z adresami kanonicznymi, żeby Google nie widział duplikatów.
 - Bez zewnętrznych czcionek, skryptów i liczników, więc nie trzeba okienka zgody na ciasteczka.
 - Polityka prywatności Gulpy: `gulpy/prywatnosc.html`. Ten sam adres jest wpisany w Google Play.
 
