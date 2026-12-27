@@ -46,6 +46,8 @@ section{padding:110px 0;position:relative}
 @media (min-width:900px){.hero video.bg{width:140%;max-width:none}}
 .hero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#1c0a14f2 0%,#1c0a14b8 42%,#1c0a1433 75%,#1c0a1400 100%),linear-gradient(0deg,#1c0a14 0%,#1c0a1400 30%)}
 .hero .wrap{position:relative;z-index:2;width:100%}
+.hero .tytul{width:min(480px,84vw);height:auto;margin:0 0 14px -18px}
+.hero .tytul + .grad{display:block;font-size:.72em;padding-bottom:.08em}
 .hero .logo{width:92px;height:92px;margin-bottom:22px;filter:drop-shadow(0 6px 24px #0008)}
 @media (max-width:700px){.hero:after{background:linear-gradient(0deg,#1c0a14 8%,#1c0a14cc 55%,#1c0a1466 100%)}.hero{align-items:flex-end}}
 .scroll{position:absolute;left:50%;bottom:26px;z-index:2;transform:translateX(-50%);color:var(--tx2);font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.7;animation:bob 2.2s ease-in-out infinite}
