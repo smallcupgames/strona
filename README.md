@@ -12,7 +12,7 @@ Języki: angielski (domyślny), polski, niemiecki, hiszpański, francuski, chiń
 
 ## Kolejna gra
 
-Nowa karta w sekcji „Gry” w `index.html` (zamiast karty „Kolejna gra się parzy”) i nowy folder, np. `nazwa-gry/`, wzorowany na `gulpy/`.
+Nowa karta w sekcji „Gry” w `index.html` (zamiast zapowiedzi „Kolejna gra: Trimmy”) i nowy folder, np. `nazwa-gry/`, wzorowany na `gulpy/`.
 
 ## Zasady
 
